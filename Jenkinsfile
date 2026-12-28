@@ -3,7 +3,7 @@
 pipeline {
     agent {
         docker {
-            image 'ruby:3.4.11'
+            image 'ruby:4.1.0'
             label 'docker&&linux'
         }
     }
